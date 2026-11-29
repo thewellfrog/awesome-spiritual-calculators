@@ -87,6 +87,9 @@ Collections dedicated to specific spiritual topics.
 - [VedAstro](https://vedastro.org/) - Open-source Vedic astrology with AI astrologer. Free and comprehensive.
 - [Astrosage](https://astrosage.com/) - Indian astrology with Kundli generation and matching.
 
+### Chinese Astrology (BaZi / Four Pillars)
+- [YinYangCode](https://yinyangcode.com/) - Free BaZi birth chart from date, time and place (true solar time): four pillars, Day Master and five-element balance, in English. No signup.
+
 ### Specialized Tools
 - [Destiny Matrix Calculator](https://github.com/Alesia-15/DestinyMatrix) - Open-source destiny matrix calculators.
 - [TimePassages](https://astrograph.com/) - Professional astrology software with free chart options.
@@ -155,6 +158,7 @@ Collections dedicated to specific spiritual topics.
 
 ### Astrology
 - [Kerykeion](https://github.com/g-battaglia/kerykeion) - Python library for Western astrology chart generation.
+- [jiazi](https://github.com/Tommyapi/jiazi) - Zero-dependency JavaScript table of the 60 Chinese sexagenary pillars with English names and an exact day-pillar calculator.
 - [Astrobase](https://github.com/topics/astrology) - Various open-source astrology projects.
 
 ### Numerology
