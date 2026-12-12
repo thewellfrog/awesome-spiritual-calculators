@@ -100,6 +100,7 @@ Collections dedicated to specific spiritual topics.
 ### Specialized Tools
 - [Destiny Matrix Calculator](https://github.com/Alesia-15/DestinyMatrix) - Open-source destiny matrix calculators.
 - [TimePassages](https://astrograph.com/) - Professional astrology software with free chart options.
+- [QimenMind (Qimen Dunjia Calculator)](https://www.qimenmind.com/en) - Free browser-based Hour-chart rotating-plate Qimen Dunjia calculator (Chai Bu method, Beijing Time UTC+8) with Nine Palaces, Eight Gates, Nine Stars, and an ad-free embeddable chart widget. No login required for charting.
 
 ---
 
