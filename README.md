@@ -85,6 +85,7 @@ Collections dedicated to specific spiritual topics.
 - [Asteria Birth Chart](https://askasteria.com/birth-chart/) - Free browser-side natal chart calculator with houses and planetary aspects in six languages, no signup required.
 
 ### Compatibility & Synastry
+- [Hey Karma Synastry](https://heykarma.app/en/synastry) - Compare planetary aspects between two birth charts in the browser, with a worked example and support for unknown birth times.
 - [Taro's Tarot Synastry Chart](https://tarostarot.com/synastry-chart) - Relationship astrology examining planetary aspects between two charts.
 - [Astro-Charts Synastry](https://astro-charts.com/tools/synastry/) - Free synastry chart with aspect analysis.
 
