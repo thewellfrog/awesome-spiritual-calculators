@@ -49,6 +49,7 @@ Collections dedicated to specific spiritual topics.
 - [Free-Tarot-Reading.net](https://free-tarot-reading.net/) - 200 million+ readings since 2002.
 - [Facade Tarot](https://facade.com/tarot) - Classic internet tarot, no signup required.
 - [iFate](https://ifate.com/) - Comprehensive divination: tarot, I-Ching, runes, numerology.
+- [Tarot Card of the Day (z-ax)](https://z-ax.com/tarot/tarot-card-of-the-day/) - Free daily card calculated from the date, the same for everyone on a given day, with Rider-Waite-Smith meanings. No signup.
 
 ### Learning Resources
 - [Biddy Tarot](https://biddytarot.com/) - Premier tarot education with courses, podcast, and community.
