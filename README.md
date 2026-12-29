@@ -43,6 +43,7 @@ Collections dedicated to specific spiritual topics.
 - [Yes or No Oracle Cards (iOS)](https://apps.apple.com/us/app/yes-or-no-oracle-cards/id6758325551) - Free iPhone app for quick single-card yes-or-no oracle draws with card meanings.
 - [Tarotap](https://tarotap.com/) - Modern AI tarot with clean interface. No signup required.
 - [Labyrinthos](https://labyrinthos.co/) - Interactive readings with beautiful digital decks and comprehensive learning resources.
+- [Starhall Tarot](https://starhalltarot.com) - Bilingual 1909 Rider-Waite-Smith tarot sanctuary featuring a free 3,003-pair card combination calculator, 2027 Justice Year birth-card and couple compatibility calculators, instant yes/no draws, and a zero-signup first AI reading.
 
 ### Classic Tarot Sites
 - [Trusted Tarot](https://trustedtarot.com/) - 20+ years experience, real shuffled cards, 4.9-star rating from 66,000+ reviews.
