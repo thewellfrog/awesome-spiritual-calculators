@@ -91,6 +91,8 @@ Collections dedicated to specific spiritual topics.
 ### Vedic Astrology
 - [VedAstro](https://vedastro.org/) - Open-source Vedic astrology with AI astrologer. Free and comprehensive.
 - [Astrosage](https://astrosage.com/) - Indian astrology with Kundli generation and matching.
+- [Kalimath Astrology](https://kalimathastrology.com/free-astrology-tools/) - Collection of free Vedic astrology calculators using the Lahiri sidereal system. No login required.
+- [Kalimath Vedic vs Western Birth Chart Converter](https://kalimathastrology.com/vedic-vs-western-birth-chart/) - Free comparison of Western tropical and Lahiri sidereal Vedic birth charts. No login required.
 
 ### Chinese Astrology (BaZi / Four Pillars)
 - [YinYangCode](https://yinyangcode.com/) - Free BaZi birth chart from date, time and place (true solar time): four pillars, Day Master and five-element balance, in English. No signup.
