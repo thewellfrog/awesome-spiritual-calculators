@@ -96,6 +96,7 @@ Collections dedicated to specific spiritual topics.
 - [YinYangCode](https://yinyangcode.com/) - Free BaZi birth chart from date, time and place (true solar time): four pillars, Day Master and five-element balance, in English. No signup.
 - [YUVYN](https://yuvyn.com/bazi-calculator) - Free English Four Pillars chart calculator with Day Master labels. Known birth time required; optional personal AI interpretation is paid.
 - [Bazi Diff](https://bazi-diff.pages.dev/) - Free BaZi Four Pillars chart and Day Master guide, with a worked example and support for uncertain birth times.
+- [XuanSeal](https://xuanseal.com/free-tools) - Free birth-date calculators for BaZi (Four Pillars), Day Master, Arcana birth cards, Destiny Matrix, and Moon Sign, with no signup.
 
 ### Specialized Tools
 - [Destiny Matrix Calculator](https://github.com/Alesia-15/DestinyMatrix) - Open-source destiny matrix calculators.
