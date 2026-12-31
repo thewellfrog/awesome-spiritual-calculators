@@ -72,6 +72,7 @@ Collections dedicated to specific spiritual topics.
 - [Numerology Calculator by suspha](https://suspha.github.io/numerology/) - Simple open-source web calculator.
 - [Swarn Siddhi Lo Shu Grid Calculator](https://swarnsiddhi.com/lo-shu-grid-calculator) - Free, no-login birth-date grid with repeated and missing digits, Mulank and Bhagyank, and visible arithmetic. Interpretations are for reflection; optional paid reports are separate.
 - [Gematria Calculator](https://gematriacalculator.pro/) - Free English, Hebrew, Jewish, simple, and reverse gematria calculator with letter-by-letter breakdowns and matching-value lookup.
+- [My Karmic Tail](https://mykarmictail.com/) - Calculates the three-number karmic tail in a Matrix of Destiny chart from a birth date, with step-by-step arithmetic and all 26 combinations.
 
 ---
 
